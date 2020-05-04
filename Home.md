@@ -5,4 +5,7 @@
 * jequery
 * bootstrab
 
+view it:
+https://naughty-lichterman-1d1d6e.netlify.app/
+
 
